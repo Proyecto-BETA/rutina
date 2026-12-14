@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Rutina y hábitos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="manifest" href="/rutina/manifest.webmanifest">
+<link rel="icon" href="/rutina/icon-192.png">
+<link rel="apple-touch-icon" href="/rutina/icon-192.png">
+<style>
+:root{--bg:#f3f6f2;--card:#fff;--ink:#16241f;--mute:#5a6b64;--line:#dbe4de;--main:#1f6f5c;--on:#fff;--acc:#e07b12;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1814;--card:#18241f;--ink:#e9f1ed;--mute:#94a8a0;--line:#263830;--main:#3fb596;--on:#0f1814;--acc:#ffa04a}}
+:root[data-theme="dark"]{--bg:#0f1814;--card:#18241f;--ink:#e9f1ed;--mute:#94a8a0;--line:#263830;--main:#3fb596;--on:#0f1814;--acc:#ffa04a}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;line-height:1.45}
+main{max-width:480px;margin:0 auto;padding:12px 16px 100px}
+h1{font-size:1.35rem;margin:6px 0 12px}
+h1::first-letter{text-transform:uppercase}
+h2{font-size:1rem;margin:0 0 10px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-top:12px}
+.hero{background:var(--main);color:var(--on);border:0}
+.hero small{opacity:.85}.hero b{display:block;font-size:1.6rem;margin:2px 0 12px}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:12px;padding:12px 16px;font-weight:700;width:100%}
+.hero .btn{width:auto}
+.link{background:none;border:0;color:var(--acc);font-weight:700;padding:4px 8px}
+.hd{display:flex;justify-content:space-between;align-items:center}
+.hab{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.hab:last-of-type{border:0}
+.nm{flex:1}.hab em{font-style:normal;font-size:.85rem;color:var(--acc);font-weight:700}
+.chk{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);background:none;font-weight:700;flex:none}
+.chk.on{background:var(--main);border-color:var(--main);color:var(--on)}
+.add{display:flex;gap:8px;margin-top:10px}
+input{flex:1;min-width:0;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px}
+.add .btn{width:auto}
+.wk{display:flex;gap:6px}
+.wk div{flex:1;text-align:center;font-size:.75rem;color:var(--mute)}
+.wk i{display:block;height:34px;border-radius:10px;background:var(--bg);margin-top:4px;position:relative;overflow:hidden}
+.wk i b{position:absolute;inset:auto 0 0 0;background:var(--main)}
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:none;border-radius:10px;padding:9px 4px;font-weight:600;font-size:.88rem}
+.seg button[aria-pressed="true"]{background:var(--main);color:var(--on)}
+.chips{display:flex;gap:6px;overflow-x:auto;margin:10px 0 0;padding-bottom:4px}
+.chip{flex:none;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-weight:600}
+.chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.ex{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 0}
+.ex:last-child{border:0}
+.ex.on span{text-decoration:line-through;color:var(--mute)}
+.ex .chk{width:28px;height:28px}
+.tm{font-size:2rem;font-weight:700;text-align:center;margin:4px 0 10px;font-variant-numeric:tabular-nums}
+.row3{display:flex;gap:8px}.row3 .btn{background:var(--main);color:var(--on)}
+.why{color:var(--mute);margin:0}
+.kv{padding:9px 0;border-bottom:1px solid var(--line)}.kv:last-child{border:0}
+.kv b{display:block}.kv span{color:var(--mute)}
+textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px;margin-top:12px}
+ul{margin:0;padding-left:18px}li{margin:5px 0}
+.tr{display:flex;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.tr:last-child{border:0}.tr b{width:34px}.tr span{flex:1}.tr em{font-style:normal;color:var(--mute);flex:1.2}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px}
+summary{font-weight:700;cursor:pointer}
+details ul{margin-top:10px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;background:none;border:0;padding:6px;font-size:.78rem;color:var(--mute);border-radius:12px}
+nav button span{display:block;font-size:1.3rem}
+nav button[aria-current="page"]{color:var(--main);font-weight:700}
+.toast{position:fixed;left:16px;right:16px;top:calc(12px + env(safe-area-inset-top,0px));background:var(--acc);color:#fff;border-radius:14px;padding:12px 14px;font-weight:700;z-index:9}
+.toast[hidden]{display:none}
+.exw{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+.exw:last-of-type{border:0}
+.exw .ex{border:0;flex:1}
+.pr{width:84px;flex:none;margin:0;padding:8px;text-align:center}
+.hs{display:block;margin-top:10px}
+.chart{color:var(--main);margin-top:8px}
+.bars{display:flex;gap:6px;align-items:flex-end;height:110px}
+.bars div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:.72rem;color:var(--mute)}
+.bars i{display:block;background:var(--main);border-radius:6px 6px 0 0;margin:3px 0}
+a{color:var(--acc);font-weight:700}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav"></nav>
+<div class="toast" id="toast" role="alert" hidden></div>
+<script>
+var KEY="rh-v1";
+var ST={hab:[{id:"ent",n:"Entrenar"},{id:"agua",n:"Beber 2 litros de agua"},{id:"sue",n:"Dormir 7 horas o más"},{id:"pro",n:"Proteína en cada comida"},{id:"cam",n:"Caminar 20 minutos"},{id:"est",n:"Estirar 5 minutos"}],log:{},ex:{},mode:"gym",goal:"masa"};
+function fixST(o){o.hab=(o.hab||[]).filter(function(h){return h&&typeof h.id==="string"&&typeof h.n==="string"});
+o.log=o.log&&typeof o.log==="object"?o.log:{};o.ex=o.ex&&typeof o.ex==="object"?o.ex:{};o.pr=o.pr&&typeof o.pr==="object"?o.pr:{};
+o.pw=Array.isArray(o.pw)?o.pw.filter(function(p){return p&&typeof p.d==="string"&&typeof p.k==="number"}):[];
+o.mode=["gym","cal","sin"].indexOf(o.mode)>-1?o.mode:"gym";o.goal=o.goal==="peso"?"peso":"masa";o.kg=typeof o.kg==="number"?o.kg:0;o.v=1;return o}
+try{var r0=JSON.parse(localStorage.getItem(KEY));if(r0&&Array.isArray(r0.hab))ST=r0}catch(e){}
+ST=fixST(ST);
+function aviso(){var t=document.getElementById("toast");if(t){t.textContent="No se pudo guardar en este teléfono. Haz una copia de seguridad en la pestaña Guía. (Toca para cerrar)";t.hidden=false;t.onclick=function(){t.hidden=true}}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(ST));return true}catch(e){aviso();return false}}
+function $(i){return document.getElementById(i)}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function p2(n){return(n<10?"0":"")+n}
+function back(n){var d=new Date();d.setDate(d.getDate()-n);return d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate())}
+function done(d,id){return(ST.log[d]||[]).indexOf(id)>-1}
+function tog(d,id){var a=ST.log[d]||[],i=a.indexOf(id);if(i>-1)a.splice(i,1);else a.push(id);ST.log[d]=a;save()}
+function streak(id){var n=0,k=done(back(0),id)?0:1;while(k<400&&done(back(k),id)){n++;k++}return n}
+(function(){var lim=back(30);Object.keys(ST.ex).forEach(function(k){if(k.slice(0,10)<lim)delete ST.ex[k]})})();
+function lunes(off){var d=new Date();d.setHours(12);d.setDate(d.getDate()-((d.getDay()+6)%7)-7*off);return d}
+function entW(off){var d=lunes(off),n=0;for(var i=0;i<7;i++){var x=new Date(d);x.setDate(d.getDate()+i);if(done(x.getFullYear()+"-"+p2(x.getMonth()+1)+"-"+p2(x.getDate()),"ent"))n++}return n}
+var DN=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],FN=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],ORD=[1,2,3,4,5,6,0];
+var PLAN={1:["pecho","Pecho y tríceps"],2:["espalda","Espalda y bíceps"],3:["piernas","Piernas"],4:["descA","Descanso activo"],5:["hombros","Hombros y core"],6:["full","Cuerpo completo y cardio suave"],0:["descT","Descanso total"]};
+function rest(k){return k.indexOf("desc")===0}
+var EX={
+pecho:{gym:["Press de banca · 4×8-10","Press inclinado con mancuernas · 3×10","Aperturas en polea · 3×12","Press francés · 3×10","Extensión de tríceps en polea · 3×12"],
+cal:["Flexiones · 4×máximo menos 2","Flexiones con pies elevados · 3×8-12","Fondos en paralelas o silla · 3×10","Flexiones diamante · 3×8-10","Plancha · 3×40 s"],
+sin:["Flexiones · 4×10-15","Flexiones con pies en una silla · 3×10","Fondos en silla · 3×12","Flexiones con manos juntas · 3×10","Plancha con toque de hombro · 3×20"]},
+espalda:{gym:["Jalón al pecho · 4×10","Remo con barra · 4×8-10","Remo en polea sentado · 3×12","Curl con barra · 3×10","Curl martillo · 3×12"],
+cal:["Dominadas (o asistidas) · 4×máximo menos 2","Remo invertido en barra baja · 4×10","Dominadas supinas · 3×6-8","Superman · 3×15","Colgarse de la barra · 3×30 s"],
+sin:["Remo con mochila cargada · 4×12","Remo invertido bajo una mesa firme · 4×8-10","Superman · 3×15","Curl con mochila · 3×12","Plancha invertida · 3×30 s"]},
+piernas:{gym:["Sentadilla con barra · 4×8-10","Prensa de piernas · 3×12","Peso muerto rumano · 3×10","Curl femoral en máquina · 3×12","Elevación de talones · 4×15"],
+cal:["Sentadilla búlgara · 4×10 por pierna","Zancadas caminando · 3×12","Sentadilla pistol asistida · 3×5","Puente de glúteo a una pierna · 3×12","Elevación de talones · 4×20"],
+sin:["Sentadilla · 4×20","Zancadas · 3×12 por pierna","Puente de glúteo · 3×15","Sentadilla isométrica en la pared · 3×45 s","Elevación de talones · 4×20"]},
+hombros:{gym:["Press militar con mancuernas · 4×10","Elevaciones laterales · 4×12-15","Pájaros (deltoide posterior) · 3×15","Plancha · 3×45 s","Elevación de piernas colgado · 3×12"],
+cal:["Flexiones pike · 4×8-10","Pino contra la pared (aguantar) · 3×20-30 s","Elevación de piernas en barra · 3×10","Plancha · 3×45 s","Escaladores · 3×30 s"],
+sin:["Flexiones pike · 4×10","Elevaciones laterales con botellas · 3×15","Plancha · 3×45 s","Bicicleta abdominal · 3×20","Escaladores · 3×30 s"]},
+full:{gym:["Sentadilla goblet · 3×12","Remo con mancuerna · 3×12","Press con mancuernas · 3×12","Plancha · 3×40 s","Cardio suave (bici o cinta) · 20 min"],
+cal:["3 vueltas: 8 dominadas o remos","15 flexiones","20 sentadillas","30 s de plancha","Caminata suave · 20 min"],
+sin:["3-4 vueltas: 20 sentadillas","12 flexiones","20 zancadas","30 s de plancha","30 s de escaladores"]},
+descA:["Caminar 30 minutos a paso cómodo","Movilidad de cadera y hombros · 10 min","Estirar espalda y piernas · 5-10 min"],
+descT:["Descanso total: nada de entrenar","Un paseo corto y tranquilo, si te apetece","Prepara la comida de la semana y duerme bien"]};
+var WHY={
+pecho:"Pecho y tríceps van juntos porque el tríceps ya trabaja en cada empuje. Después de este día, ese grupo descansa 48 horas o más antes de volver a entrenarse.",
+espalda:"Los jalones y remos trabajan espalda y bíceps a la vez. Va después del pecho para que los músculos que empujan descansen mientras tú tiras.",
+piernas:"Son los músculos más grandes: piden más energía y más recuperación. Van a mitad de semana, con un día de descanso activo justo después.",
+hombros:"Los hombros ya recibieron trabajo indirecto los días anteriores, así que hoy se trabajan con foco. El core te da estabilidad para todos los demás ejercicios.",
+full:"Es un día ligero que repite todo el cuerpo con poco volumen: mantiene el hábito y suma movimiento sin agotarte antes del descanso total.",
+descA:"Los músculos crecen mientras descansas, no mientras entrenas. Caminar y estirar mejora la circulación y reduce la rigidez, sin gastar energía de recuperación.",
+descT:"Descanso total: sueño, buena comida y cero estrés físico. Evita el sobreentrenamiento y llegas con fuerza al lunes."};
+var CO={
+masa:{t:"Ganar masa muscular",pts:[["Calorías","Un superávit leve: unas 250-400 kcal por encima de lo que gastas."],["Proteína","1,6 a 2,2 g por kg de peso corporal al día, repartida en 4-5 comidas."],["Carbohidratos","Altos: son el combustible para entrenar fuerte y recuperarte."],["Grasas","Alrededor del 20-30 % de las calorías: aguacate, aceite de oliva, frutos secos."]],
+nota:"Para ganar más rápido, la clave no es comer sin límite: un superávit grande solo suma grasa. Lo que acelera es proteína constante, carbohidratos cerca del entreno, subir peso o repeticiones cada semana y dormir 7-9 horas.",
+tE:"Más carbohidratos",tD:"Carbos moderados, misma proteína",
+ent:["Desayuno: avena con leche, plátano y 2-3 huevos.","Almuerzo: arroz, pollo o carne magra, verduras y aceite de oliva.","Antes de entrenar: pan o arroz con atún, o yogur con fruta.","Después: pasta o papa con pescado o pollo y ensalada.","Antes de dormir: yogur o leche con frutos secos."],
+desc:["Mantén la misma proteína, pero baja un poco las porciones de arroz, pasta o pan.","Suma verduras, legumbres y grasas buenas.","No saltes comidas: tu músculo se repara hoy."],
+foods:["Huevos, pollo, pavo, carne magra, pescado, atún","Leche, yogur, queso fresco","Arroz, avena, papa, pasta, pan integral","Lentejas, frijoles, garbanzos","Plátano, frutos secos, mantequilla de maní, aguacate"]},
+peso:{t:"Bajar de peso",pts:[["Calorías","Un déficit moderado: unas 300-500 kcal por debajo de lo que gastas. Más que eso suele rebotar."],["Ritmo","Bajar alrededor de 0,25-0,75 kg por semana es un ritmo sostenible."],["Proteína","1,6 a 2,0 g por kg al día: protege tu músculo mientras bajas grasa."],["Volumen","La mitad del plato en verduras, y bebe agua antes de comer."]],
+nota:"Pasar hambre extrema no acelera nada: baja la energía, empeora el entreno y te hace perder músculo. Entrena fuerza igual, porque es lo que mantiene el músculo mientras bajas.",
+tE:"Carbos moderados cerca del entreno",tD:"Menos carbos, más verduras",
+ent:["Desayuno: huevos con verduras y una fruta.","Antes de entrenar: fruta con yogur natural.","Almuerzo: pollo o pescado, medio plato de verduras y una porción de arroz o papa.","Cena: proteína con ensalada grande."],
+desc:["Baja los carbohidratos y sube las verduras y la proteína.","Legumbres y fruta entera te mantienen saciado.","Evita ultraprocesados y bebidas azucaradas."],
+foods:["Pollo, pavo, pescado, huevos, atún","Yogur natural, queso fresco","Verduras de todos los colores","Lentejas, frijoles, garbanzos","Fruta entera, avena, papa cocida"]}};
+var GU=[
+["Mejor hora para entrenar y por qué",["La mejor hora es la que puedes repetir todos los días.","Si puedes elegir, media tarde (16-19 h): el cuerpo está más caliente, rindes más y las articulaciones están más sueltas que a primera hora.","Por la mañana también funciona y ayuda a no fallar; calienta 10 minutos, porque el cuerpo está más rígido.","Una sesión dura 45-70 minutos. Pasado ese tiempo sube el cansancio y baja la calidad.","Evita entrenar fuerte 2-3 horas antes de dormir: te activa y puede costarte conciliar el sueño.","Come 1-3 horas antes del entreno y una comida con proteína después."]],
+["Días de descanso y por qué",["El músculo no crece en el gimnasio: crece durante el descanso, cuando se repara.","Deja 48 horas o más antes de volver a trabajar el mismo grupo muscular.","Descanso activo (caminar, estirar) ayuda a recuperarte. Descanso total es para dormir y comer bien.","Señales de que necesitas descansar más: cansancio constante, rendimiento que baja, mal sueño y dolor que no se va."]],
+["Ayuno intermitente: ¿ayuda?",["Puede ayudar a bajar de peso porque te facilita comer menos. No tiene magia: lo que cuenta es el déficit total del día.","Cómo empezar: ayuno de 12 horas (por ejemplo, cenar a las 20 h y desayunar a las 8 h). Luego 14 y después 16 horas (ventana de comida de 8 h, como 12:00 a 20:00).","Durante el ayuno: agua, café o té sin azúcar. Rompe el ayuno con proteína y no con dulces.","Para ganar masa muscular no suele convenir: cuesta llegar a las calorías y la proteína del día.","Entrenar en ayuno es posible con ejercicio suave. Para fuerza pesada rindes mejor comiendo antes.","No lo hagas si estás embarazada, tienes diabetes o tomas medicación, eres menor de edad o has tenido problemas con la comida. Consulta antes a un profesional."]],
+["Progresión y técnica",["Calienta 5-10 minutos antes de empezar: movilidad y una serie ligera.","Técnica primero, peso después. Un ejercicio bien hecho vale más que uno pesado.","Para crecer, trabaja entre 8 y 12 repeticiones, dejando 1-2 repeticiones de reserva.","Cuando termines todas las series con repeticiones de sobra, sube un poco el peso o las repeticiones.","Si estás empezando, haz solo 3 días (lunes, miércoles y viernes) y suma el resto después."]],
+["Agua y sueño",["Agua: busca orina clara. Unos 2-3 litros al día, más con calor o si sudas mucho.","Sueño: 7-9 horas. Dormir poco sube el hambre, baja la fuerza y frena la recuperación.","Acuéstate y levántate a la misma hora y deja el móvil un rato antes de dormir."]],
+["Aviso importante",["Esto es orientación general y no reemplaza a un médico ni a un nutricionista.","Si tienes lesión, enfermedad, estás embarazada o tomas medicación, consulta antes de empezar.","Si sientes mareo, dolor en el pecho o dolor agudo, para."]]];
+var tab="hoy",sel=new Date().getDay(),ed=false,T={end:0,iv:0};
+function startT(s){try{if(!T.ac){var AC=window.AudioContext||window.webkitAudioContext;if(AC)T.ac=new AC()}if(T.ac&&T.ac.resume)T.ac.resume()}catch(x){}clearInterval(T.iv);T.end=Date.now()+s*1000;T.iv=setInterval(tick,250);tick()}
+function tick(){var e=$("tm");if(!e)return;if(!T.end){e.textContent="Descanso entre series";return}
+var l=Math.ceil((T.end-Date.now())/1000);
+if(l<=0){e.textContent="¡Listo, sigue!";T.end=0;clearInterval(T.iv);try{if(navigator.vibrate)navigator.vibrate(300)}catch(x){}try{if(T.ac){var o=T.ac.createOscillator();o.frequency.value=880;o.connect(T.ac.destination);o.start();o.stop(T.ac.currentTime+.4)}}catch(x){}return}
+e.textContent=Math.floor(l/60)+":"+p2(l%60)}
+function seg(items,cur,fn){var s=el("div","seg");items.forEach(function(i){var b=el("button","",i[1]);b.setAttribute("aria-pressed",i[0]===cur);b.onclick=function(){fn(i[0])};s.appendChild(b)});return s}
+function vHoy(m){
+var t=new Date(),p=PLAN[t.getDay()],td=back(0);
+m.appendChild(el("h1","",t.toLocaleDateString("es",{weekday:"long",day:"numeric",month:"long"})));
+var c=el("div","card hero");c.appendChild(el("small","","Hoy toca"));c.appendChild(el("b","",p[1]));
+var b=el("button","btn",rest(p[0])?"Ver el descanso":"Ver la rutina");b.onclick=function(){tab="ent";sel=t.getDay();render()};c.appendChild(b);c.appendChild(el("small","hs","Entrenamientos esta semana: "+entW(0)));m.appendChild(c);
+var h=el("div","card"),dn=ST.hab.filter(function(x){return done(td,x.id)}).length,hd=el("div","hd");
+hd.appendChild(el("h2","","Hábitos de hoy: "+dn+" de "+ST.hab.length));
+var eb=el("button","link",ed?"Listo":"Editar");eb.onclick=function(){ed=!ed;render()};hd.appendChild(eb);h.appendChild(hd);
+ST.hab.forEach(function(x){
+var r=el("div","hab"),on=done(td,x.id),k=el("button","chk"+(on?" on":""),on?"✓":"");
+k.setAttribute("aria-label","Marcar "+x.n);k.onclick=function(){tog(td,x.id);render()};
+r.appendChild(k);r.appendChild(el("span","nm",x.n));
+var s=streak(x.id);if(s)r.appendChild(el("em","","🔥 "+s));
+if(ed){var d=el("button","link","×");d.setAttribute("aria-label","Quitar hábito");d.onclick=function(){ST.hab=ST.hab.filter(function(y){return y.id!==x.id});save();render()};r.appendChild(d)}
+h.appendChild(r)});
+var a=el("div","add"),inp=el("input");inp.placeholder="Nuevo hábito";inp.maxLength=40;inp.setAttribute("aria-label","Nuevo hábito");
+var ab=el("button","btn","Añadir");
+ab.onclick=function(){var v=inp.value.trim();if(!v){inp.focus();return}ST.hab.push({id:"h"+Date.now(),n:v});save();render()};
+a.appendChild(inp);a.appendChild(ab);h.appendChild(a);m.appendChild(h);
+var w=el("div","card");w.appendChild(el("h2","","Últimos 7 días"));var wk=el("div","wk");
+for(var i=6;i>=0;i--){var ds=back(i),dd=new Date();dd.setDate(dd.getDate()-i);
+var n=ST.hab.filter(function(x){return done(ds,x.id)}).length,pc=ST.hab.length?Math.round(n/ST.hab.length*100):0;
+var col=el("div","",DN[dd.getDay()]),cell=el("i"),f=el("b");f.style.height=pc+"%";cell.appendChild(f);col.appendChild(cell);wk.appendChild(col)}
+w.appendChild(wk);m.appendChild(w)}
+function vEnt(m){
+m.appendChild(el("h1","","Entrenar"));
+m.appendChild(seg([["gym","Con aparatos"],["cal","Calistenia"],["sin","Sin aparatos"]],ST.mode,function(v){ST.mode=v;save();render()}));
+var ch=el("div","chips");
+ORD.forEach(function(d){var b=el("button","chip",DN[d]);b.setAttribute("aria-pressed",d===sel);b.onclick=function(){sel=d;render()};ch.appendChild(b)});
+m.appendChild(ch);
+var p=PLAN[sel],k=p[0],c=el("div","card");c.appendChild(el("h2","",FN[sel]+": "+p[1]));
+var L=rest(k)?EX[k]:EX[k][ST.mode],tdy=new Date().getDay()===sel,td=back(0);
+L.forEach(function(x,i){
+if(rest(k)){c.appendChild(el("div","kv",x));return}
+var key=td+"|"+sel+"|"+ST.mode+"|"+i,on=!!ST.ex[key],b=el("button","ex"+(on?" on":""));
+b.appendChild(el("span","chk"+(on?" on":""),on?"✓":""));b.appendChild(el("span","",x));
+b.onclick=function(){if(ST.ex[key])delete ST.ex[key];else ST.ex[key]=1;save();render()};
+var w=el("div","exw");w.appendChild(b);var pi=document.createElement("input");pi.className="pr";pi.maxLength=12;pi.placeholder="kg o reps";pi.setAttribute("aria-label","Peso o repeticiones de "+x);
+var nm=x.split(" · ")[0];pi.value=ST.pr[nm]||"";pi.onchange=function(){var v=pi.value.trim();if(v)ST.pr[nm]=v;else delete ST.pr[nm];save()};w.appendChild(pi);c.appendChild(w)});
+if(!rest(k)){var hn=el("p","why","Anota a la derecha el peso o las repeticiones que usaste. La próxima vez, intenta superarlo.");hn.style.marginTop="10px";c.appendChild(hn)}
+m.appendChild(c);
+if(tdy&&!rest(k)){var fin=done(td,"ent"),fb=el("button","btn",fin?"✓ Entrenamiento hecho":"Terminé el entrenamiento");
+fb.style.marginTop="12px";fb.onclick=function(){tog(td,"ent");render()};m.appendChild(fb)}
+var w=el("div","card");w.appendChild(el("h2","","¿Por qué hoy?"));w.appendChild(el("p","why",WHY[k]));m.appendChild(w);
+if(!rest(k)){var tm=el("div","card");tm.appendChild(el("h2","","Cronómetro de descanso"));
+var d=el("div","tm","Descanso entre series");d.id="tm";tm.appendChild(d);
+var r=el("div","row3");[60,90,120].forEach(function(s){var b=el("button","btn",s+" s");b.onclick=function(){startT(s)};r.appendChild(b)});
+tm.appendChild(r);tm.appendChild(el("p","why","Fuerza pesada: 90-120 s. Ejercicios ligeros o calistenia: 60 s."));m.appendChild(tm)}}
+function vCom(m){
+var g=CO[ST.goal];
+m.appendChild(el("h1","","Comer"));
+m.appendChild(seg([["masa","Ganar músculo"],["peso","Bajar de peso"]],ST.goal,function(v){ST.goal=v;save();render()}));
+var c=el("div","card");c.appendChild(el("h2","",g.t));
+g.pts.forEach(function(x){var r=el("div","kv");r.appendChild(el("b","",x[0]));r.appendChild(el("span","",x[1]));c.appendChild(r)});m.appendChild(c);
+var n=el("div","card");n.appendChild(el("h2","",ST.goal==="masa"?"¿Cómo ganar más rápido?":"Para hacerlo bien"));n.appendChild(el("p","why",g.nota));m.appendChild(n);
+var pc=el("div","card");pc.appendChild(el("h2","","Calculadora de proteína"));
+var pk=document.createElement("input");pk.type="number";pk.inputMode="decimal";pk.placeholder="Tu peso en kg";pk.setAttribute("aria-label","Tu peso en kilos");if(ST.kg)pk.value=ST.kg;
+var po=el("p","why");po.style.marginTop="10px";
+function calc(){var k=parseFloat(pk.value);if(!k||k<20||k>300){po.textContent="Escribe tu peso para ver cuántos gramos de proteína te convienen al día.";return}
+po.textContent="Entre "+Math.round(k*1.6)+" y "+Math.round(k*(ST.goal==="masa"?2.2:2.0))+" g de proteína al día, repartidos en 3-5 comidas."}
+pk.oninput=function(){var k=parseFloat(pk.value);ST.kg=k>0?k:0;save();calc()};calc();pc.appendChild(pk);pc.appendChild(po);m.appendChild(pc);
+var w=el("div","card");w.appendChild(el("h2","","Qué comer cada día"));
+ORD.forEach(function(d){var r=el("div","tr");r.appendChild(el("b","",DN[d]));r.appendChild(el("span","",PLAN[d][1]));r.appendChild(el("em","",rest(PLAN[d][0])?g.tD:g.tE));w.appendChild(r)});m.appendChild(w);
+function box(t,a){var d=document.createElement("details"),s=el("summary","",t);d.appendChild(s);var u=el("ul");a.forEach(function(x){u.appendChild(el("li","",x))});d.appendChild(u);m.appendChild(d)}
+box("Menú de un día de entreno",g.ent);box("Menú de un día de descanso",g.desc);box("Alimentos base",g.foods)}
+function vGui(m){
+m.appendChild(el("h1","","Guía"));
+GU.forEach(function(x){var d=document.createElement("details");d.appendChild(el("summary","",x[0]));var u=el("ul");x[1].forEach(function(l){u.appendChild(el("li","",l))});d.appendChild(u);m.appendChild(d)});backup(m)}
+function backup(m){var c=el("div","card");c.appendChild(el("h2","","Copia de seguridad"));
+c.appendChild(el("p","why","Tus datos viven solo en este teléfono. Copia una copia de seguridad y guárdala en tus notas o mándatela por mensaje."));
+var b=el("button","btn","Copiar copia de seguridad");b.style.marginTop="10px";
+b.onclick=function(){var s=JSON.stringify({app:"rutina",v:1,st:ST});try{navigator.clipboard.writeText(s).then(function(){b.textContent="¡Copiada!"},function(){b.textContent="No se pudo copiar"})}catch(e){b.textContent="No se pudo copiar"}};c.appendChild(b);
+var t=document.createElement("textarea");t.rows=4;t.placeholder="Pega aquí una copia para restaurar";t.setAttribute("aria-label","Copia para restaurar");c.appendChild(t);
+var r=el("button","btn","Restaurar copia");r.style.marginTop="10px";
+r.onclick=function(){try{var o=JSON.parse(t.value);if(!o||o.app!=="rutina"||!o.st||!Array.isArray(o.st.hab))throw 0;if(o.v&&o.v>1)throw 0;ST=fixST(o.st);save();render()}catch(e){r.textContent="Copia no válida, revisa el texto"}};
+c.appendChild(r);m.appendChild(c)}
+function vPro(m){
+m.appendChild(el("h1","","Progreso"));
+var c=el("div","card");c.appendChild(el("h2","","Peso corporal"));
+var a=el("div","add"),inp=document.createElement("input");inp.type="number";inp.inputMode="decimal";inp.placeholder="Tu peso de hoy (kg)";inp.setAttribute("aria-label","Peso de hoy en kilos");
+var gb=el("button","btn","Guardar");
+gb.onclick=function(){var k=parseFloat(inp.value);if(!k||k<20||k>300){inp.focus();return}var d=back(0);
+ST.pw=ST.pw.filter(function(p){return p.d!==d});ST.pw.push({d:d,k:Math.round(k*10)/10});ST.pw.sort(function(x,y){return x.d<y.d?-1:1});ST.pw=ST.pw.slice(-90);ST.kg=k;save();render()};
+a.appendChild(inp);a.appendChild(gb);c.appendChild(a);
+var P=ST.pw;
+if(!P.length){var e0=el("p","why","Anota tu peso de vez en cuando, por ejemplo una vez por semana a la misma hora, para ver la tendencia.");e0.style.marginTop="10px";c.appendChild(e0)}
+else{var f=P[0],l=P[P.length-1],df=Math.round((l.k-f.k)*10)/10;
+var tx=el("p","why","Último registro: "+l.k+" kg"+(P.length>1?". Cambio desde el primero: "+(df>0?"+":"")+df+" kg.":"."));tx.style.marginTop="10px";c.appendChild(tx);
+var q=P.slice(-12),ks=q.map(function(p){return p.k}),mn=Math.min.apply(null,ks),mx=Math.max.apply(null,ks);if(mx===mn)mx=mn+1;
+var pts=q.map(function(p,i){return[q.length>1?10+i*280/(q.length-1):150,100-(p.k-mn)/(mx-mn)*80]});
+var gs='<svg viewBox="0 0 300 110" width="100%" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" points="'+pts.map(function(p){return p[0].toFixed(1)+","+p[1].toFixed(1)}).join(" ")+'"/>'+pts.map(function(p){return'<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="4" fill="currentColor"/>'}).join("")+"</svg>";
+var ch=el("div","chart");ch.innerHTML=gs;c.appendChild(ch);
+var un=el("button","link","Borrar el último registro");un.onclick=function(){ST.pw.pop();save();render()};c.appendChild(un)}
+m.appendChild(c);
+var w=el("div","card");w.appendChild(el("h2","","Entrenamientos por semana"));var bars=el("div","bars");
+for(var o=7;o>=0;o--){var n=entW(o),dd=lunes(o),col=el("div"),bi=el("i");bi.style.height=(n/7*60)+"px";
+col.appendChild(el("span","",String(n)));col.appendChild(bi);col.appendChild(el("span","",p2(dd.getDate())+"/"+p2(dd.getMonth()+1)));bars.appendChild(col)}
+w.appendChild(bars);w.appendChild(el("p","why","Cada barra es una semana, de lunes a domingo: cuántos días marcaste Entrenar."));m.appendChild(w)}
+function render(){var m=$("app");m.innerHTML="";({hoy:vHoy,ent:vEnt,com:vCom,pro:vPro,gui:vGui})[tab](m);navr();tick()}
+function navr(){var n=$("nav");n.innerHTML="";
+[["hoy","🏠","Hoy"],["ent","🏋️","Entrenar"],["com","🍽️","Comer"],["pro","📈","Progreso"],["gui","📖","Guía"]].forEach(function(x){
+var b=el("button");b.innerHTML="<span>"+x[1]+"</span>"+x[2];if(x[0]===tab)b.setAttribute("aria-current","page");
+b.onclick=function(){tab=x[0];render();window.scrollTo(0,0)};n.appendChild(b)})}
+try{if("serviceWorker" in navigator)window.addEventListener("load",function(){navigator.serviceWorker.register("/rutina/sw.js",{scope:"/rutina/"})})}catch(e){}
+render();
+</script>
+</body>
+</html>
